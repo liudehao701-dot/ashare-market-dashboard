@@ -31,6 +31,8 @@ const explicitReplace=(content,original,replacement)=>{
   return content.replace(original,replacement);
 };
 let page=explicitReplace(html,"from '/portfolio.mjs'","from './portfolio.mjs'");
+page=explicitReplace(page,"const next=Object.hasOwn(pageTitles,requested)?requested:'assets';",
+  "const next=Object.hasOwn(pageTitles,requested)?requested:'market';");
 page=explicitReplace(page,"fetch('/snapshot')","fetch('./snapshot.json',{cache:'no-store'})");
 page=explicitReplace(page,"fetch('/news-snapshot',refresh?{method:'POST',headers:{'X-News-Refresh':'1'}}:{})",
   "fetch('./latest_news.json',{cache:'no-store'})");
