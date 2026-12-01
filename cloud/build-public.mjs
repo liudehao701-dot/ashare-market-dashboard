@@ -1,5 +1,6 @@
 import {copyFile,mkdir,readFile,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
+import {execFileSync} from 'node:child_process';
 
 const [source='.',output='.local-run/public-site']=process.argv.slice(2);
 const read=path=>readFile(join(source,path),'utf8');
@@ -39,11 +40,11 @@ page=explicitReplace(page,"fetch('/news-snapshot',refresh?{method:'POST',headers
 page=explicitReplace(page,"const snapshot=await response.json();",`const snapshot=await response.json();
   const bj=new Date(Date.now()+28800000).toISOString();
   let tradingDay=bj.slice(0,10);
-  const previousDate=d=>new Date(Date.parse(d+'T00:00Z')-86400000).toISOString().slice(0,10);
-  if(bj.slice(11,16)<'19:10')tradingDay=previousDate(tradingDay);
+  const priorCalendarDay=d=>new Date(Date.parse(d+'T00:00Z')-86400000).toISOString().slice(0,10);
+  if(bj.slice(11,16)<'19:10')tradingDay=priorCalendarDay(tradingDay);
   const closures=[['01-01','01-03'],['02-15','02-23'],['04-04','04-06'],['05-01','05-05'],['06-19','06-21'],['09-25','09-27'],['10-01','10-07']];
   while([0,6].includes(new Date(tradingDay+'T00:00Z').getUTCDay())||
-    (tradingDay.startsWith('2026-')&&closures.some(([from,to])=>tradingDay.slice(5)>=from&&tradingDay.slice(5)<=to)))tradingDay=previousDate(tradingDay);
+    (tradingDay.startsWith('2026-')&&closures.some(([from,to])=>tradingDay.slice(5)>=from&&tradingDay.slice(5)<=to)))tradingDay=priorCalendarDay(tradingDay);
   snapshot.expected=tradingDay.startsWith('2026-')?tradingDay:null;
   snapshot.stale=snapshot.expected? snapshot.target<snapshot.expected : null;`);
 page=explicitReplace(page,"const response=await fetch(url), data=await response.json();",
@@ -51,6 +52,9 @@ page=explicitReplace(page,"const response=await fetch(url), data=await response.
 page=explicitReplace(page,'id="syncPortfolio">同步持仓至私有 GitHub','id="syncPortfolio" hidden>同步持仓至私有 GitHub');
 page=explicitReplace(page,'id="syncPortfolioStatus" role="status"></small>','id="syncPortfolioStatus" role="status">公开静态版 · 持仓同步在本地看板操作</small>');
 page=page.replace('</head>',`<style>@media(max-width:700px){input,select,textarea{font-size:16px}.holdingForm input,.holdingForm select{min-width:0;width:100%}}</style></head>`);
+const module=page.match(/<script type="module">([\s\S]*?)<\/script>/)?.[1];
+if(!module)throw Error('看板 JavaScript 缺失');
+execFileSync(process.execPath,['--input-type=module','--check'],{input:module,stdio:['pipe','inherit','inherit']});
 JSON.parse(news);
 await mkdir(output,{recursive:true});
 await Promise.all([
