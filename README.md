@@ -1,2 +1,24 @@
-# ashare-market-dashboard
-A-share market research dashboard and public data
+# 沪深研究公开看板
+
+[打开看板](https://liudehao701-dot.github.io/ashare-market-dashboard/) · [原始日报](latest.md) · [新闻快照](latest_news.md)
+
+静态版复用 A-share-research 看板的 HTML、CSS 和图表。发布包只包含公众行情、新闻和应用代码。持仓编辑、交易流水及确认同步继续在原有本地看板操作。
+
+## 自动更新
+
+时区使用北京时间。公开仓库自行运行与私有项目相同的公开数据采集代码，无需读取私有仓库或配置令牌。
+
+- 工作日 16:30 采集行情，19:10 检查补采。同一天已有完整行情便跳过重复采集。
+- 每天 09:00、12:00、16:30、22:00 更新新闻。
+- GitHub Actions 采集并发布 Pages。调度和部署存在排队延迟，实际行情日和采集状态见页面。
+- 采集异常时，构建优先回退至最近 14 天内可读取的完整日报并保留异常说明。上一版静态站在部署失败时继续可访问。
+
+## 维护
+
+手动运行 Actions 中的「更新并发布公开行情看板」，可选择仅发布、行情、新闻或全部。修改界面后提交 `dashboard.html`，再选择「仅发布」即可更新网站。也可运行：
+
+```sh
+node cloud/build-public.mjs . dist
+```
+
+公开仓库使用免费的 GitHub Pages 与标准 GitHub 托管运行器。本地电脑无需保持在线。中国大陆访问速度和可用性因网络而异。
