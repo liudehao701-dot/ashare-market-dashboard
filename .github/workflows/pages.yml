@@ -1,0 +1,85 @@
+name: 更新并发布公开行情看板
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 更新范围
+        type: choice
+        options: [publish, all, market, news]
+        default: publish
+  schedule:
+    - cron: '0 1 * * *'
+    - cron: '0 4 * * *'
+    - cron: '30 8 * * *'
+    - cron: '10 11 * * 1-5'
+    - cron: '0 14 * * *'
+concurrency:
+  group: public-market-pages
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 更新公开数据
+        id: collect
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          failed=0
+          if [[ "$MODE" == all || "$MODE" == market || "$SCHEDULE" == '30 8 * * *' || "$SCHEDULE" == '10 11 * * 1-5' ]]; then
+            target=$(node --input-type=module -e 'import {scheduledTarget} from "./research.mjs"; console.log(scheduledTarget());')
+            if [[ ! -s "data/$target/status.csv" ]] || [[ $(grep -c '"目标日已获取","'"$target"'"' "data/$target/status.csv") != 12 ]]; then
+              for attempt in 1 2 3; do
+                result=0
+                node research.mjs --target "$target" || result=$?
+                if [[ "$result" == 0 ]]; then break; fi
+                echo "::warning::公开行情采集失败，目标 $target，第 $attempt 次，code=$result"
+                if [[ "$attempt" != 3 ]]; then sleep $((attempt * 10)); fi
+              done
+              if [[ "$result" != 0 ]]; then failed=1; fi
+            fi
+          fi
+          if [[ "$MODE" == all || "$MODE" == news || ( -n "$SCHEDULE" && "$SCHEDULE" != '10 11 * * 1-5' ) ]]; then
+            node news.mjs || failed=1
+          fi
+          echo "failed=$failed" >> "$GITHUB_OUTPUT"
+      - name: 保存公开快照
+        run: |
+          git add -- latest.md latest_news.json latest_news.md reports data
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update public market and news snapshot"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push; then exit 0; fi
+            sleep "$attempt"
+          done
+          exit 1
+      - run: node cloud/build-public.mjs . dist
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: publish
+      - name: 标记采集异常
+        if: steps.collect.outputs.failed == '1'
+        run: |
+          echo "::error::行情或新闻未完整取得，已保留最近有效行情。"
+          exit 1
