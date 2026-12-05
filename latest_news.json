@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:56:21.206Z",
+  "updated_at": "2026-12-05T17:22:18.801Z",
   "status": "正常",
   "retained": false,
   "statuses": [
@@ -42,11 +42,186 @@
   ],
   "articles": [
     {
+      "published_at": "2026-12-05T16:11:13.000Z",
+      "source": "深圳商报·读创",
+      "title": "11天6涨停、年内翻倍！东方海洋及相关责任人因未及时披露关联交易收监管函",
+      "url": "https://finance.eastmoney.com/a/202612063948469594.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-05T16:08:03.000Z",
+      "source": "财闻",
+      "title": "三未信安成A股最牛翻倍股，比特币价格跌破41000美元，都是抗量子带的吗？",
+      "url": "https://finance.eastmoney.com/a/202612063948468954.html",
+      "category": "A股、海外科技"
+    },
+    {
+      "published_at": "2026-12-05T16:04:47.000Z",
+      "source": "21世纪经济报道",
+      "title": "天数智芯副总裁郭为：在有限功耗里找大算力，云边端一体是最优解",
+      "url": "https://finance.eastmoney.com/a/202612063948468758.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T16:03:00.000Z",
+      "source": "21世纪经济报道",
+      "title": "辽宁成大董事长徐飚：传统企业要先上AI的车，再谈坐哪节车厢",
+      "url": "https://finance.eastmoney.com/a/202612063948468835.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-05T16:01:30.000Z",
+      "source": "信息时报",
+      "title": "搭算力、给资金、建基地 广州为AI影视个体创作者铺路",
+      "url": "https://finance.eastmoney.com/a/202612063948469096.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-05T16:01:26.000Z",
+      "source": "信息时报",
+      "title": "记者探营第十六届中国国际航空航天博览会 歼-35A将首次真机静态展示",
+      "url": "https://finance.eastmoney.com/a/202612063948469295.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-05T15:23:17.000Z",
+      "source": "东西问",
+      "title": "伊朗称俘获一艘参与搜救美军飞行员的无人艇；据称该艇价值超150万美元，伊朗切断通信，将其引导至海岸并俘获",
+      "url": "https://finance.eastmoney.com/a/202612053948464868.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-05T15:17:08.000Z",
+      "source": "央视财经",
+      "title": "“销量飙涨达600%”！订单紧俏到按小时发货→",
+      "url": "https://finance.eastmoney.com/a/202612053948467276.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-05T15:14:19.000Z",
+      "source": "深圳商报·读创",
+      "title": "杰美特终止移动智能终端配件扩产项目，3.16亿元转投PCB精密刀具，公司扣非净利连亏五年",
+      "url": "https://finance.eastmoney.com/a/202612053948464450.html",
+      "category": "海外科技、PCB"
+    },
+    {
+      "published_at": "2026-12-05T14:54:37.000Z",
+      "source": "中国基金报",
+      "title": "比特币崩盘，原因曝光",
+      "url": "https://finance.eastmoney.com/a/202612053948465514.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-05T14:52:00.000Z",
+      "source": "上海证券报·中国证券网",
+      "title": "量客投资创始人李冬昕：量化投资迈向多元化发展阶段 底层能力建设迎来深层次变革",
+      "url": "https://fund.eastmoney.com/a/202612053948463273.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T14:51:24.000Z",
+      "source": "上海证券报·中国证券网",
+      "title": "鸣熙资本总经理陈昊炜：发挥多周期策略优势 有效应对市场波动",
+      "url": "https://fund.eastmoney.com/a/202612053948463622.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T14:51:00.000Z",
+      "source": "新华社",
+      "title": "2026腾冲科学家论坛聚焦前沿领域和科技成果产业转化",
+      "url": "https://finance.eastmoney.com/a/202612053948465260.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T14:50:15.000Z",
+      "source": "上海证券报·中国证券网",
+      "title": "国泰海通研报：预计摩尔线程2027年营收达123亿元",
+      "url": "https://finance.eastmoney.com/a/202612053948462943.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T14:49:00.000Z",
+      "source": "新华社",
+      "title": "伊朗称俘获一艘参与搜救美军飞行员的无人艇",
+      "url": "https://finance.eastmoney.com/a/202612053948465037.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-05T14:34:43.000Z",
+      "source": "券商中国",
+      "title": "外接系统管理失守！弘业期货再收警示函，三年累计九次问责",
+      "url": "https://finance.eastmoney.com/a/202612053948458967.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T14:33:39.000Z",
+      "source": "科创板日报",
+      "title": "事关AI大模型，字节罕见发声！",
+      "url": "https://finance.eastmoney.com/a/202612053948459055.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T14:29:00.000Z",
+      "source": "上海证券报",
+      "title": "珠海航展开幕在即，多家A股公司参展",
+      "url": "https://finance.eastmoney.com/a/202612053948458734.html",
+      "category": "A股、通信"
+    },
+    {
+      "published_at": "2026-12-05T14:29:00.000Z",
+      "source": "上海证券报",
+      "title": "688496，12月11日直接摘牌",
+      "url": "https://finance.eastmoney.com/a/202612053948458822.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-05T14:26:31.000Z",
+      "source": "中国经营报",
+      "title": "大唐发电拟定增募资80亿元 加码布局煤电项目",
+      "url": "https://finance.eastmoney.com/a/202612053948457490.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T14:01:28.000Z",
+      "source": "财联社",
+      "title": "量化超额收益承压，极端行情怎么办？人工干预容易两头挨打",
+      "url": "https://fund.eastmoney.com/a/202612053948456218.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T13:56:00.000Z",
+      "source": "南方都市报",
+      "title": "深圳冰川网络遭游戏引擎Unity起诉，索赔超2000万元",
+      "url": "https://finance.eastmoney.com/a/202612053948455547.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T13:42:00.000Z",
+      "source": "央视财经",
+      "title": "马斯克要“烧毁”1000颗卫星",
+      "url": "https://finance.eastmoney.com/a/202612053948467765.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-05T12:54:21.000Z",
+      "source": "每日经济新闻",
+      "title": "从工厂节水到海外社区共建，盛新锂能荣获“最具社会责任上市公司”",
+      "url": "https://finance.eastmoney.com/a/202612053948447195.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-05T12:49:00.000Z",
+      "source": "证券时报网",
+      "title": "天顺风能，董事长被留置",
+      "url": "https://finance.eastmoney.com/a/202612053948447458.html",
+      "category": "A股"
+    },
+    {
       "published_at": "2026-12-05T12:48:05.000Z",
       "source": "南方都市报",
       "title": "数智科技大会落地广州，中国电信释放AI基建新信号",
       "url": "https://finance.eastmoney.com/a/202612053948446628.html",
-      "category": "海外科技、通信、算力"
+      "category": "通信、海外科技、算力"
     },
     {
       "published_at": "2026-12-05T12:41:12.000Z",
@@ -60,7 +235,7 @@
       "source": "每日经济新闻",
       "title": "腾讯致歉：叫停Token额度试点；英伟达承认内部控制存在重大缺陷丨每经晚参",
       "url": "https://finance.eastmoney.com/a/202612053948446256.html",
-      "category": "海外科技、通信"
+      "category": "通信、海外科技"
     },
     {
       "published_at": "2026-12-05T12:38:00.000Z",
@@ -82,6 +257,13 @@
       "title": "002531，董事长被留置",
       "url": "https://finance.eastmoney.com/a/202612053948445680.html",
       "category": "A股、海外科技"
+    },
+    {
+      "published_at": "2026-12-05T12:31:58.000Z",
+      "source": "华夏时报网",
+      "title": "行政村100％通5G，20毫秒直达南亚、东南亚，云岭大地铺就“信息天路”",
+      "url": "https://finance.eastmoney.com/a/202612053948446048.html",
+      "category": "通信"
     },
     {
       "published_at": "2026-12-05T12:30:00.000Z",
@@ -138,6 +320,13 @@
       "title": "事关脑机接口，这一国家级数据中心启动筹建",
       "url": "https://finance.eastmoney.com/a/202612053948442875.html",
       "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T11:50:29.000Z",
+      "source": "新财富杂志",
+      "title": "账上3亿元，信濠光电却掏9.5亿，跨界收购比亚迪滴滴合资公司，车和流量一起收租",
+      "url": "https://finance.eastmoney.com/a/202612053948441737.html",
+      "category": "CPO"
     },
     {
       "published_at": "2026-12-05T11:45:29.000Z",
@@ -229,6 +418,13 @@
       "title": "五一视界CEO谈具身智能阵痛：三战A股IPO，没对赌压力",
       "url": "https://finance.eastmoney.com/a/202612053948424514.html",
       "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T08:57:14.000Z",
+      "source": "中国新闻网",
+      "title": "四川遂宁加快电子信息产业建圈强链 拓展区域合作空间",
+      "url": "https://finance.eastmoney.com/a/202612053948453727.html",
+      "category": "PCB"
     },
     {
       "published_at": "2026-12-05T08:28:00.000Z",
@@ -6207,153 +6403,6 @@
       "title": "美股强劲反弹后何去何从？华尔街多维度研判后市",
       "url": "http://finance.eastmoney.com/a/202611293942414881.html",
       "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T16:49:30.000Z",
-      "source": "上观新闻",
-      "title": "深海评|日本安全政策正在打开怎样的缺口？",
-      "url": "http://global.eastmoney.com/a/202611283942408528.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T16:13:52.000Z",
-      "source": "信息时报",
-      "title": "2026世界生命科学大会在广州开幕\n                         共探生命科学开放融合创新之路",
-      "url": "http://finance.eastmoney.com/a/202611293942413466.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T16:10:00.000Z",
-      "source": "人民网",
-      "title": "以深化改革之进 夯实资本市场之稳",
-      "url": "http://finance.eastmoney.com/a/202611283942404318.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-11-28T16:03:21.000Z",
-      "source": "券商中国",
-      "title": "摩根大通最新发声！亚洲股市将迎上行周期年",
-      "url": "http://finance.eastmoney.com/a/202611283942410885.html",
-      "category": "半导体设备、A股、海外科技、通信、算力"
-    },
-    {
-      "published_at": "2026-11-28T15:26:00.000Z",
-      "source": "证券日报",
-      "title": "广哈通信总经理王勇：资本赋能 聚力构筑价值增长闭环",
-      "url": "http://finance.eastmoney.com/a/202611283942414068.html",
-      "category": "通信、算力"
-    },
-    {
-      "published_at": "2026-11-28T15:24:00.000Z",
-      "source": "证券日报",
-      "title": "何平：货币自律至关重要",
-      "url": "http://forex.eastmoney.com/a/202611283942412334.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T15:15:42.000Z",
-      "source": "界面新闻",
-      "title": "马斯克再“画大饼”：未来SpaceX市值将是全球经济规模100万倍",
-      "url": "http://finance.eastmoney.com/a/202611283942412060.html",
-      "category": "通信、算力"
-    },
-    {
-      "published_at": "2026-11-28T15:14:46.000Z",
-      "source": "中国基金报",
-      "title": "OpenAI，大战苹果",
-      "url": "http://finance.eastmoney.com/a/202611283942411594.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T15:02:00.000Z",
-      "source": "海报新闻",
-      "title": "海量财经 | 消费者称在好特卖购物时被指损坏商品，监控澄清后要求道歉但未获回复",
-      "url": "http://finance.eastmoney.com/a/202611283942411780.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T14:47:05.000Z",
-      "source": "每日经济新闻",
-      "title": "今年以来沪深两市新增披露近千单回购计划 预计回购金额上限超3000亿元",
-      "url": "http://finance.eastmoney.com/a/202611283942410662.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T14:46:04.000Z",
-      "source": "广州日报",
-      "title": "广州白云人工智能与机器人产业研究院揭牌",
-      "url": "http://finance.eastmoney.com/a/202611283942410728.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-11-28T14:45:00.000Z",
-      "source": "南方财经网",
-      "title": "今年以来公募基金、券商自营、各类养老金、保险资金等中长期资金合计净买入A股近8500亿元",
-      "url": "http://stock.eastmoney.com/a/202611283942410495.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-11-28T14:27:40.000Z",
-      "source": "中国证券报",
-      "title": "国常会定调后 资本市场持续回暖有望获支撑",
-      "url": "http://forex.eastmoney.com/a/202611283942404556.html",
-      "category": "A股、算力"
-    },
-    {
-      "published_at": "2026-11-28T14:21:01.000Z",
-      "source": "大河财立方",
-      "title": "冯骥发长文谈AI冲击：若劳动被替代，AI创造的超额财富怎么分？",
-      "url": "http://finance.eastmoney.com/a/202611283942411329.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-11-28T13:53:21.000Z",
-      "source": "每日经济新闻",
-      "title": "单只实验猴价格高至26万元；水贝金店：周末人多到挤不进来；加密货币市场10万人爆仓；全球最大的“人造太阳”建造又有新进展丨每经晚参",
-      "url": "http://finance.eastmoney.com/a/202611283942400413.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-11-28T13:52:00.000Z",
-      "source": "财联社",
-      "title": "华为“朋友圈”差异化布局：锚定L3分水岭、“星驰”明年上车|直击广州车展",
-      "url": "http://finance.eastmoney.com/a/202611283942400256.html",
-      "category": "通信、算力"
-    },
-    {
-      "published_at": "2026-11-28T13:43:00.000Z",
-      "source": "证券时报网",
-      "title": "对话美国圣克拉拉大学教授陆海兵：AI规模化落地，可信治理决定产品能否卖出去",
-      "url": "http://finance.eastmoney.com/a/202611283942399496.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-11-28T13:28:54.000Z",
-      "source": "第一财经",
-      "title": "周六重大事件汇总",
-      "url": "http://finance.eastmoney.com/a/202611283942397579.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-11-28T13:06:37.000Z",
-      "source": "界面新闻",
-      "title": "移民船在西班牙加那利群岛“搁浅”，至少造成20人死伤",
-      "url": "http://global.eastmoney.com/a/202611283942401734.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-11-28T13:00:47.000Z",
-      "source": "证券时报",
-      "title": "经济热点评论：资本市场稳市有底气，源自这四方面！",
-      "url": "http://finance.eastmoney.com/a/202611283942402835.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-11-28T12:58:00.000Z",
-      "source": "上海证券报",
-      "title": "国常会释放多重信号，券商首席解读来了",
-      "url": "http://finance.eastmoney.com/a/202611283942402985.html",
-      "category": "A股"
     }
   ]
 }
