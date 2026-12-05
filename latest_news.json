@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:48:49.622Z",
+  "updated_at": "2026-12-05T12:56:21.206Z",
   "status": "正常",
   "retained": false,
   "statuses": [
@@ -41,6 +41,202 @@
     }
   ],
   "articles": [
+    {
+      "published_at": "2026-12-05T12:48:05.000Z",
+      "source": "南方都市报",
+      "title": "数智科技大会落地广州，中国电信释放AI基建新信号",
+      "url": "https://finance.eastmoney.com/a/202612053948446628.html",
+      "category": "海外科技、通信、算力"
+    },
+    {
+      "published_at": "2026-12-05T12:41:12.000Z",
+      "source": "财联社",
+      "title": "国家级脑机接口数据中心启动筹建，多重因素推动脑机接口商业化加速落地，主要上市公司布局情况",
+      "url": "https://finance.eastmoney.com/a/202612053948446361.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-05T12:39:40.000Z",
+      "source": "每日经济新闻",
+      "title": "腾讯致歉：叫停Token额度试点；英伟达承认内部控制存在重大缺陷丨每经晚参",
+      "url": "https://finance.eastmoney.com/a/202612053948446256.html",
+      "category": "海外科技、通信"
+    },
+    {
+      "published_at": "2026-12-05T12:38:00.000Z",
+      "source": "21世纪经济报道",
+      "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+      "url": "https://forex.eastmoney.com/a/202612053948445867.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-05T12:37:05.000Z",
+      "source": "深圳商报·读创",
+      "title": "前三季度净利下滑45%，现金流骤降八成！安利股份获机构调研：汽车内饰成第二大品类，半导体复合新材料少量量产",
+      "url": "https://finance.eastmoney.com/a/202612053948446755.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-05T12:32:00.000Z",
+      "source": "证券时报",
+      "title": "002531，董事长被留置",
+      "url": "https://finance.eastmoney.com/a/202612053948445680.html",
+      "category": "A股、海外科技"
+    },
+    {
+      "published_at": "2026-12-05T12:30:00.000Z",
+      "source": "中国证券报",
+      "title": "光瓶白酒“变身”潮玩，溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化",
+      "url": "https://finance.eastmoney.com/a/202612053948445791.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-05T12:16:43.000Z",
+      "source": "央视新闻客户端",
+      "title": "12月5日晚间央视新闻联播要闻集锦",
+      "url": "https://finance.eastmoney.com/a/202612053948445030.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-05T12:11:00.000Z",
+      "source": "证券时报网",
+      "title": "大手笔！豪威集团，拟84亿元“追光”",
+      "url": "https://finance.eastmoney.com/a/202612053948445388.html",
+      "category": "CPO、通信、算力"
+    },
+    {
+      "published_at": "2026-12-05T12:08:42.000Z",
+      "source": "每日经济新闻",
+      "title": "香港中文大学（深圳）公共政策学院副院长肖耿：以“跨境双总部”将香港“软件”装进内地“硬件”",
+      "url": "https://finance.eastmoney.com/a/202612053948444150.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T12:08:31.000Z",
+      "source": "上观新闻",
+      "title": "2049不远了！这份报告首次成体系推演AGI时代的人类生活",
+      "url": "https://finance.eastmoney.com/a/202612053948444267.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-05T12:04:00.000Z",
+      "source": "证券时报网",
+      "title": "上海沿浦设立半导体公司，构建硬科技全链条创新布局",
+      "url": "https://finance.eastmoney.com/a/202612053948444794.html",
+      "category": "半导体设备、通信、算力"
+    },
+    {
+      "published_at": "2026-12-05T12:00:12.000Z",
+      "source": "上海证券报",
+      "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
+      "url": "https://finance.eastmoney.com/a/202612053948443494.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T11:58:00.000Z",
+      "source": "上海证券报",
+      "title": "事关脑机接口，这一国家级数据中心启动筹建",
+      "url": "https://finance.eastmoney.com/a/202612053948442875.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-05T11:45:29.000Z",
+      "source": "21世纪经济报道",
+      "title": "东莞下场“追光”，一批“国字号”成果从书架加速走向货架",
+      "url": "https://finance.eastmoney.com/a/202612053948441633.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-05T11:41:00.000Z",
+      "source": "21世纪经济报道",
+      "title": "PEEK材料需求升温，中研复材布局机器人、航空航天等新赛道",
+      "url": "https://finance.eastmoney.com/a/202612053948439550.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-05T11:35:24.000Z",
+      "source": "广州日报",
+      "title": "中国电信柯瑞文：智能服务收入突破80亿元，着力打造领先的AI服务商",
+      "url": "https://finance.eastmoney.com/a/202612053948440738.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-05T11:34:01.000Z",
+      "source": "证券时报",
+      "title": "大手笔！603501，拟84亿元“追光”",
+      "url": "https://finance.eastmoney.com/a/202612053948437961.html",
+      "category": "CPO、通信"
+    },
+    {
+      "published_at": "2026-12-05T10:54:19.000Z",
+      "source": "每日经济新闻",
+      "title": "近一半港股公司市值低于5亿港元 香港中小上市公司协会主席席春迎支招如何跳出“中等市值陷阱”",
+      "url": "https://finance.eastmoney.com/a/202612053948443780.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T10:49:42.000Z",
+      "source": "时代周报",
+      "title": "美股“不打烊”！纳斯达克将23小时交易，港交所拟延长时段，有投资者感概“终于不用熬夜看盘了”",
+      "url": "https://finance.eastmoney.com/a/202612053948437490.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T10:26:08.000Z",
+      "source": "深圳商报·读创",
+      "title": "七成股份、三成现金，华锐精密拟7.2亿元收购明和通达100%股权，切入PCB钻针领域",
+      "url": "https://finance.eastmoney.com/a/202612053948433081.html",
+      "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-05T10:04:44.000Z",
+      "source": "深圳商报·读创",
+      "title": "中铝国际拟1元转让三家高速项目各30%股权，同比解除84.41亿元担保承诺，公司股价年内跌约三成",
+      "url": "https://finance.eastmoney.com/a/202612053948427354.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T09:59:50.000Z",
+      "source": "央广财经",
+      "title": "一座越建越宽的桥：深港通十年观察",
+      "url": "https://finance.eastmoney.com/a/202612053948427791.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T09:41:21.000Z",
+      "source": "21世纪经济报道",
+      "title": "立信会计师事务所杨志国：并购新趋势显现，未来机遇、风险并存",
+      "url": "https://finance.eastmoney.com/a/202612053948430925.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T09:29:54.000Z",
+      "source": "界面新闻",
+      "title": "台积电魏哲家：晶圆产能已无额外分配空间 设备交付不足制约扩产",
+      "url": "https://finance.eastmoney.com/a/202612053948425181.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-05T09:01:01.000Z",
+      "source": "华夏时报网",
+      "title": "两家A股上市公司拟划入中国特种化工集团，这些领域值得关注",
+      "url": "https://finance.eastmoney.com/a/202612053948426057.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T08:58:00.000Z",
+      "source": "南方都市报",
+      "title": "五一视界CEO谈具身智能阵痛：三战A股IPO，没对赌压力",
+      "url": "https://finance.eastmoney.com/a/202612053948424514.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-05T08:28:00.000Z",
+      "source": "中国证券报",
+      "title": "145家机构，“盯”上1家公司",
+      "url": "https://finance.eastmoney.com/a/202612053948422911.html",
+      "category": "PCB"
+    },
     {
       "published_at": "2026-12-05T07:57:48.000Z",
       "source": "财联社",
@@ -200,7 +396,7 @@
       "source": "中国经营报",
       "title": "9.5亿募资逆周期扩产 欧科亿卡位AI耗材赛道",
       "url": "https://finance.eastmoney.com/a/202612053948412371.html",
-      "category": "A股、PCB、算力"
+      "category": "PCB、A股、算力"
     },
     {
       "published_at": "2026-12-05T06:05:26.000Z",
@@ -236,6 +432,13 @@
       "title": "切入PCB领域！688059，披露重组预案",
       "url": "https://finance.eastmoney.com/a/202612053948408570.html",
       "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-05T04:45:47.000Z",
+      "source": "期货日报",
+      "title": "全球铂市场明年将供应短缺 AI蕴藏长期需求潜力",
+      "url": "https://finance.eastmoney.com/a/202612053948405286.html",
+      "category": "宏观政策"
     },
     {
       "published_at": "2026-12-05T04:45:15.000Z",
@@ -331,16 +534,16 @@
     {
       "published_at": "2026-12-05T02:25:00.000Z",
       "source": "科创板日报",
-      "title": "艾恩半导体完成Pre-A+轮融资 投资方为光谷产投、远致创投",
-      "url": "https://finance.eastmoney.com/a/202612053948385715.html",
-      "category": "半导体设备"
+      "title": "映讯芯光完成超亿元A轮融资 中芯聚源、浦东科投领投",
+      "url": "https://finance.eastmoney.com/a/202612053948386752.html",
+      "category": "CPO"
     },
     {
       "published_at": "2026-12-05T02:25:00.000Z",
       "source": "科创板日报",
-      "title": "映讯芯光完成超亿元A轮融资 中芯聚源、浦东科投领投",
-      "url": "https://finance.eastmoney.com/a/202612053948386752.html",
-      "category": "CPO"
+      "title": "艾恩半导体完成Pre-A+轮融资 投资方为光谷产投、远致创投",
+      "url": "https://finance.eastmoney.com/a/202612053948385715.html",
+      "category": "半导体设备"
     },
     {
       "published_at": "2026-12-05T02:24:00.000Z",
@@ -348,6 +551,13 @@
       "title": "芯界光核完成亿元级天使+轮融资 华控基金领投",
       "url": "https://finance.eastmoney.com/a/202612053948387755.html",
       "category": "CPO"
+    },
+    {
+      "published_at": "2026-12-05T02:10:20.000Z",
+      "source": "券商中国",
+      "title": "广发证券彦建宇：AI推理驱动产业变革 “AI+并购”重构传统产业价值",
+      "url": "https://finance.eastmoney.com/a/202612053948382849.html",
+      "category": "宏观政策"
     },
     {
       "published_at": "2026-12-05T02:01:00.000Z",
@@ -368,7 +578,7 @@
       "source": "21世纪经济报道",
       "title": "单周失血近200亿元！“易中天”领衔光模块遭主力资金天量流出",
       "url": "https://finance.eastmoney.com/a/202612053948379156.html",
-      "category": "半导体设备、存储芯片"
+      "category": "存储芯片、半导体设备"
     },
     {
       "published_at": "2026-12-05T00:52:44.000Z",
@@ -411,6 +621,13 @@
       "title": "突发，霍尔木兹海峡，油轮爆炸；沙特首都传出爆炸声，居民收到警报；基辅遭袭致1死12伤；国际油价下跌；钟睒睒捐赠100亿元股份｜每经早参",
       "url": "https://finance.eastmoney.com/a/202612053948364072.html",
       "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-04T23:00:49.000Z",
+      "source": "中国证券报",
+      "title": "证监会拟出台新规 严惩内幕交易违法行为",
+      "url": "https://stock.eastmoney.com/a/202612053948184766.html",
+      "category": "宏观政策"
     },
     {
       "published_at": "2026-12-04T21:37:55.000Z",
@@ -6137,76 +6354,6 @@
       "title": "国常会释放多重信号，券商首席解读来了",
       "url": "http://finance.eastmoney.com/a/202611283942402985.html",
       "category": "A股"
-    },
-    {
-      "published_at": "2026-11-28T12:48:11.000Z",
-      "source": "广州日报新花城",
-      "title": "奕境X9纯电版上市，全系标配华为乾崑智驾ADS 5四激光方案",
-      "url": "http://finance.eastmoney.com/a/202611283942396068.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-11-28T12:41:35.000Z",
-      "source": "新华社",
-      "title": "三个维度透视前10个月规上工业利润走势",
-      "url": "http://finance.eastmoney.com/a/202611283942403844.html",
-      "category": "存储芯片、宏观政策"
-    },
-    {
-      "published_at": "2026-11-28T12:41:29.000Z",
-      "source": "国际金融报",
-      "title": "国常会重磅部署资本市场改革，解读来了！",
-      "url": "http://forex.eastmoney.com/a/202611283942403727.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-11-28T12:38:53.000Z",
-      "source": "消费日报财经",
-      "title": "A股多个指数样本调整，12月11日收市后生效",
-      "url": "http://finance.eastmoney.com/a/202611283942394857.html",
-      "category": "A股、通信"
-    },
-    {
-      "published_at": "2026-11-28T11:44:08.000Z",
-      "source": "华夏时报网",
-      "title": "近10亿元分红方案落地！PCB龙头胜宏科技难摆脱大客户依赖",
-      "url": "http://finance.eastmoney.com/a/202611283942390366.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-11-28T11:10:00.000Z",
-      "source": "人民网",
-      "title": "国常会深化资本市场改革 强化“国家队”作用",
-      "url": "http://finance.eastmoney.com/a/202611283942404451.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-11-28T10:38:00.000Z",
-      "source": "科创板日报",
-      "title": "硬科技投向标|广东：鼓励算力中心优先使用国产芯片 中星微IPO辅导进入验收程序",
-      "url": "http://finance.eastmoney.com/a/202611283942383527.html",
-      "category": "CPO、半导体设备"
-    },
-    {
-      "published_at": "2026-11-28T10:14:59.000Z",
-      "source": "央视财经",
-      "title": "重量级定调！国常会首提“国家队”，释放重要信号→",
-      "url": "http://finance.eastmoney.com/a/202611283942386896.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-11-28T10:08:00.000Z",
-      "source": "上海证券报·中国证券网",
-      "title": "华夏理财天工34号的“过山车”：6个月最大回撤54%",
-      "url": "http://bank.eastmoney.com/a/202611283942380460.html",
-      "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-11-28T09:49:37.000Z",
-      "source": "大河财立方",
-      "title": "国常会释放新信号，A股后市怎么走？十大券商最新解读→",
-      "url": "http://finance.eastmoney.com/a/202611283942386984.html",
-      "category": "半导体设备、宏观政策"
     }
   ]
 }
