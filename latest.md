@@ -1,6 +1,6 @@
 # A 股市场研究日报
 
-生成时间（北京时间） 2026-12-08 06:01:31
+生成时间（北京时间） 2026-12-08 08:29:41
 目标行情日 2026-12-07。目标交易日历状态：交易日。
 采集结果 有缺失或滞后，详见下方采集状态。
 
@@ -29,17 +29,17 @@
 
 ## 采集状态
 
-- 行情 / 上证指数 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 深证成指 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 创业板指 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 上证指数 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 深证成指 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 创业板指 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
 - 行情 / 科创50 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 沪深300 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 深证综指 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 半导体设备（含材料） · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / CPO · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / PCB · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 算力 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 通信 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
-- 行情 / 存储芯片 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；91.push2his.eastmoney.com ETIMEDOUT
+- 行情 / 沪深300 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 深证综指 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 半导体设备（含材料） · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / CPO · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / PCB · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 算力 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 通信 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
+- 行情 / 存储芯片 · 失败 · push2his.eastmoney.com UND&#95;ERR&#95;SOCKET；7.push2his.eastmoney.com ETIMEDOUT；91.push2his.eastmoney.com UND&#95;ERR&#95;SOCKET
 
 CSV 目录 `data/2026-12-07/`，包括行情、沪深成交额和状态。行情来源为东方财富。
