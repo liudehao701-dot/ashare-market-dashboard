@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:02:47.213Z",
+  "updated_at": "2026-12-16T22:03:42.506Z",
   "status": "正常",
   "retained": false,
   "statuses": [
@@ -42,6 +42,125 @@
   ],
   "articles": [
     {
+      "published_at": "2026-12-16T22:00:46.000Z",
+      "source": "东方财富Choice数据",
+      "title": "东方财富财经早餐 12月17日周四",
+      "url": "https://finance.eastmoney.com/a/202612163957180964.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-16T21:47:22.000Z",
+      "source": "东方财富(国际)",
+      "title": "美股成交额前20：美股半导体全线大涨 AMD涨超9%",
+      "url": "https://stock.eastmoney.com/a/202612173957273744.html",
+      "category": "海外科技、存储芯片、通信"
+    },
+    {
+      "published_at": "2026-12-16T21:42:56.000Z",
+      "source": "东方财富(国际)",
+      "title": "美股ETF追踪 | 芯片股集体大涨 三倍做多半导体ETF涨超19%",
+      "url": "https://stock.eastmoney.com/a/202612173957272892.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-16T21:26:57.000Z",
+      "source": "东方财富研究中心",
+      "title": "12月17日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+      "url": "https://finance.eastmoney.com/a/202612173957240189.html",
+      "category": "A股、半导体设备、算力"
+    },
+    {
+      "published_at": "2026-12-16T21:16:06.000Z",
+      "source": "第一财经",
+      "title": "美股收涨，道指涨0.42%，标普500指数涨1.16%，纳指涨1.37%",
+      "url": "https://stock.eastmoney.com/a/202612173957270893.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-16T21:11:58.000Z",
+      "source": "央视新闻",
+      "title": "欧乌推进联合研发“弗雷娅”反导系统 谋求防务自主",
+      "url": "https://finance.eastmoney.com/a/202612173957269949.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-16T21:00:51.000Z",
+      "source": "东方财富Choice数据",
+      "title": "美股三大指数集体收涨 费城半导体指数大涨约6%",
+      "url": "https://finance.eastmoney.com/a/202612173957268424.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-16T21:00:07.000Z",
+      "source": "东方财富Choice数据",
+      "title": "美股三大指数集体收涨 费城半导体指数涨近6% 芯片、存储、云计算服务商板块大涨",
+      "url": "https://finance.eastmoney.com/a/202612163957182491.html",
+      "category": "海外科技、存储芯片"
+    },
+    {
+      "published_at": "2026-12-16T20:48:45.000Z",
+      "source": "上海证券报",
+      "title": "产业趋势向好叠加资金助推 机构看好国产自主可控板块",
+      "url": "https://finance.eastmoney.com/a/202612173957253510.html",
+      "category": "海外科技、半导体设备、算力"
+    },
+    {
+      "published_at": "2026-12-16T20:36:57.000Z",
+      "source": "上海证券报",
+      "title": "上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段",
+      "url": "https://finance.eastmoney.com/a/202612173957253775.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-16T20:17:26.000Z",
+      "source": "经济参考报",
+      "title": "为生育养育减负 多地打出政策“组合拳”",
+      "url": "https://finance.eastmoney.com/a/202612173957265552.html",
+      "category": "宏观政策"
+    },
+    {
+      "published_at": "2026-12-16T20:17:13.000Z",
+      "source": "经济参考报",
+      "title": "从“能跑”到“好用” 无人驾驶加速驶向现实生活",
+      "url": "https://finance.eastmoney.com/a/202612173957265182.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-16T20:17:09.000Z",
+      "source": "经济参考报",
+      "title": "智驾收费：关键不是“收不收”而是“值不值”",
+      "url": "https://finance.eastmoney.com/a/202612173957264482.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-16T20:16:58.000Z",
+      "source": "经济参考报",
+      "title": "志芯科技：为高功率芯片“退烧”",
+      "url": "https://finance.eastmoney.com/a/202612173957264698.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-16T19:26:43.000Z",
+      "source": "财联社",
+      "title": "意大利通过新规 禁止15岁以下未成年人独立开设社媒账号",
+      "url": "https://finance.eastmoney.com/a/202612173957258077.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-16T19:23:08.000Z",
+      "source": "财联社",
+      "title": "Anthropic再谋170亿美元融资 拟用于采购英伟达芯片",
+      "url": "https://finance.eastmoney.com/a/202612173957258642.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-16T19:15:44.000Z",
+      "source": "央视财经",
+      "title": "存储芯片，将迎暴跌？最新预测→",
+      "url": "https://finance.eastmoney.com/a/202612173957257868.html",
+      "category": "存储芯片"
+    },
+    {
       "published_at": "2026-12-16T18:47:54.000Z",
       "source": "财联社",
       "title": "美股走高 标普500指数、纳指涨超1%",
@@ -53,7 +172,7 @@
       "source": "上海证券报",
       "title": "半导体主题ETF突破2000亿元 设备赛道资金与景气度共振",
       "url": "https://finance.eastmoney.com/a/202612173957254143.html",
-      "category": "A股、海外科技、半导体设备、算力"
+      "category": "A股、半导体设备、算力、海外科技"
     },
     {
       "published_at": "2026-12-16T18:13:50.000Z",
@@ -61,13 +180,6 @@
       "title": "Anthropic联手Arm推进物理AI标准 英飞凌、亚马逊等巨头纷纷入局",
       "url": "https://finance.eastmoney.com/a/202612173957255643.html",
       "category": "通信、算力"
-    },
-    {
-      "published_at": "2026-12-16T18:10:07.000Z",
-      "source": "东方财富Choice数据",
-      "title": "美股三大指数震荡上涨 费城半导体指数涨近4% 国际油价走强、金银价格下挫",
-      "url": "https://finance.eastmoney.com/a/202612163957182491.html",
-      "category": "海外科技、存储芯片"
     },
     {
       "published_at": "2026-12-16T18:04:12.000Z",
@@ -88,28 +200,14 @@
       "source": "上海证券报",
       "title": "这些经济热词折射出哪些势与变",
       "url": "https://finance.eastmoney.com/a/202612173957255113.html",
-      "category": "A股、海外科技、通信、算力"
-    },
-    {
-      "published_at": "2026-12-16T18:03:57.000Z",
-      "source": "上海证券报",
-      "title": "上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段",
-      "url": "https://finance.eastmoney.com/a/202612173957253775.html",
-      "category": "A股"
+      "category": "A股、通信、海外科技、算力"
     },
     {
       "published_at": "2026-12-16T18:03:51.000Z",
       "source": "上海证券报",
       "title": "创业板指收涨1.29% 光通信和人形机器人板块走强",
       "url": "https://finance.eastmoney.com/a/202612173957253952.html",
-      "category": "A股、海外科技、半导体设备、CPO、通信、算力"
-    },
-    {
-      "published_at": "2026-12-16T18:03:45.000Z",
-      "source": "上海证券报",
-      "title": "产业趋势向好叠加资金助推 机构看好国产自主可控板块",
-      "url": "https://finance.eastmoney.com/a/202612173957253510.html",
-      "category": "海外科技、半导体设备、算力"
+      "category": "A股、半导体设备、CPO、通信、海外科技、算力"
     },
     {
       "published_at": "2026-12-16T18:03:13.000Z",
@@ -152,6 +250,13 @@
       "title": "中兴通讯拟发行1.48亿股H股 长鑫科技子公司全部认购",
       "url": "https://finance.eastmoney.com/a/202612173957251344.html",
       "category": "A股"
+    },
+    {
+      "published_at": "2026-12-16T17:29:54.000Z",
+      "source": "财联社",
+      "title": "存储涨价周期明年或见顶 摩根大通为何仍看好后市？",
+      "url": "https://finance.eastmoney.com/a/202612163957108373.html",
+      "category": "半导体设备、存储芯片"
     },
     {
       "published_at": "2026-12-16T17:24:00.000Z",
@@ -490,13 +595,6 @@
       "category": "CPO"
     },
     {
-      "published_at": "2026-12-16T13:29:54.000Z",
-      "source": "财联社",
-      "title": "存储涨价周期明年或见顶 摩根大通为何仍看好后市？",
-      "url": "https://finance.eastmoney.com/a/202612163957108373.html",
-      "category": "半导体设备"
-    },
-    {
       "published_at": "2026-12-16T13:20:58.000Z",
       "source": "国际金融报",
       "title": "消费回调，科技走强，A股下周或迎变盘窗口",
@@ -557,7 +655,7 @@
       "source": "第一财经",
       "title": "2026年千元股浮沉录：从5只同框到茅台独守，AI热度退潮",
       "url": "https://finance.eastmoney.com/a/202612163957074773.html",
-      "category": "半导体设备、PCB"
+      "category": "PCB、半导体设备"
     },
     {
       "published_at": "2026-12-16T12:48:19.000Z",
@@ -8972,20 +9070,6 @@
       "title": "推进新型基础设施集约高效发展",
       "url": "https://finance.eastmoney.com/a/202612103951622616.html",
       "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-12-09T22:03:12.000Z",
-      "source": "东方财富研究中心",
-      "title": "12月10日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-      "url": "https://finance.eastmoney.com/a/202612103951600568.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-09T22:00:05.000Z",
-      "source": "东方财富Choice数据",
-      "title": "东方财富财经早餐 12月10日周四",
-      "url": "https://finance.eastmoney.com/a/202612093951517629.html",
-      "category": "半导体设备"
     }
   ]
 }
