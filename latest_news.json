@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:47:05.149Z",
+  "updated_at": "2026-12-24T07:04:53.446Z",
   "status": "正常",
   "retained": false,
   "statuses": [
@@ -42,6 +42,314 @@
   ],
   "articles": [
     {
+      "published_at": "2026-12-24T07:00:47.000Z",
+      "source": "东方财富Choice数据",
+      "title": "A股三大指数收涨 成交额仅1.2万亿 机器人板块大涨",
+      "url": "https://finance.eastmoney.com/a/202612243963314698.html",
+      "category": "A股、海外科技"
+    },
+    {
+      "published_at": "2026-12-24T06:59:39.000Z",
+      "source": "财联社",
+      "title": "华尔街三大投行看涨中国：沪深300明年最高有望涨超20%",
+      "url": "https://finance.eastmoney.com/a/202612243963313740.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-24T06:57:38.000Z",
+      "source": "每日经济新闻",
+      "title": "20cm速递|科创人工智能ETF国泰（589110）标的指数盘中飘红1.76%，近10日获资金增持",
+      "url": "https://stock.eastmoney.com/a/202612243963313283.html",
+      "category": "A股、海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:57:37.000Z",
+      "source": "每日经济新闻",
+      "title": "20cm速递|科创100ETF国泰（588120）标的指数涨1.87%，连续2日获资金净流入",
+      "url": "https://stock.eastmoney.com/a/202612243963313362.html",
+      "category": "A股、海外科技、半导体设备"
+    },
+    {
+      "published_at": "2026-12-24T06:55:36.000Z",
+      "source": "每日经济新闻",
+      "title": "运营商资本开支结构转向算力，传统网络投资占比主动下调",
+      "url": "https://stock.eastmoney.com/a/202612243963314484.html",
+      "category": "海外科技、通信、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:55:36.000Z",
+      "source": "第一财经",
+      "title": "生物医学新技术强监管：强化受试者保护，数据造假零容忍",
+      "url": "https://finance.eastmoney.com/a/202612243963314934.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-24T06:54:01.000Z",
+      "source": "华夏时报网",
+      "title": "探讨美元见顶仍然为时尚早",
+      "url": "https://forex.eastmoney.com/a/202612243963314750.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:53:53.000Z",
+      "source": "科技日报",
+      "title": "90后、00后占七成！这届年轻人为什么偏爱“只工作、不上班”？",
+      "url": "https://finance.eastmoney.com/a/202612243963307189.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:53:12.000Z",
+      "source": "财联社",
+      "title": "年终盘点：科技巨头发债潮背后，谁为AI算力买单？",
+      "url": "https://bond.eastmoney.com/a/202612243963313590.html",
+      "category": "通信、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:47:25.000Z",
+      "source": "北京商报",
+      "title": "自变量开源首个面向具身机器人的智能体框架XR-Harness",
+      "url": "https://finance.eastmoney.com/a/202612243963308717.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-24T06:46:06.000Z",
+      "source": "每日经济新闻",
+      "title": "朱一明：不赌周期赌长期",
+      "url": "https://finance.eastmoney.com/a/202612243963306468.html",
+      "category": "A股、存储芯片、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:45:36.000Z",
+      "source": "界面新闻",
+      "title": "科创芯片ETF鹏华(588920)标的指数涨超1%，国产大模型和AI芯片加速融合",
+      "url": "https://stock.eastmoney.com/a/202612243963310156.html",
+      "category": "通信、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:44:11.000Z",
+      "source": "21世纪经济报道",
+      "title": "钢铁板块异动，重庆钢铁地天板后炸板",
+      "url": "https://finance.eastmoney.com/a/202612243963308353.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-24T06:41:34.000Z",
+      "source": "界面新闻",
+      "title": "AI工具黑客攻击激增！网络安全巨头满负荷运转！太极股份、长亮科技涨超6%，云计算ETF汇添富(159273)指数震荡上涨，ETF连续2日吸金！",
+      "url": "https://stock.eastmoney.com/a/202612243963307832.html",
+      "category": "A股、算力"
+    },
+    {
+      "published_at": "2026-12-24T06:41:00.000Z",
+      "source": "财中社",
+      "title": "重庆钢铁董事长提议回购股份额度上调至5亿元至10亿元",
+      "url": "https://finance.eastmoney.com/a/202612243963307423.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-24T06:36:11.000Z",
+      "source": "21世纪经济报道",
+      "title": "存储大厂加速扩产带动设备需求，科创半导体ETF易方达（589910）等布局半导体设备国产化机遇",
+      "url": "https://stock.eastmoney.com/a/202612243963303212.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-24T06:36:00.000Z",
+      "source": "21世纪经济报道",
+      "title": "回购上限拟增至10亿，重庆钢铁打响1元保卫战，盘中上演地天板",
+      "url": "https://finance.eastmoney.com/a/202612243963304943.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-24T06:29:00.000Z",
+      "source": "证券时报网",
+      "title": "【盘中播报】22只A股跌停 煤炭行业跌幅最大",
+      "url": "https://stock.eastmoney.com/a/202612243963303064.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-24T06:26:43.000Z",
+      "source": "界面新闻",
+      "title": "组网时间表后移之后：低轨卫星互联网的地面终端与T/R芯片环节走到哪一步",
+      "url": "https://finance.eastmoney.com/a/202612243963296912.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-24T06:26:40.000Z",
+      "source": "财联社",
+      "title": "存储大厂加速扩产带动设备需求，科创半导体ETF易方达（589910）等布局半导体设备国产替代机遇",
+      "url": "https://stock.eastmoney.com/a/202612243963300612.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-24T06:25:17.000Z",
+      "source": "大鱼财经工作室",
+      "title": "中国平安发布“北大国际医生”AI医疗服务品牌，披露2026年度十大服务案例",
+      "url": "https://insurance.eastmoney.com/a/202612243963296517.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-24T06:17:26.000Z",
+      "source": "中国基金报",
+      "title": "港股三大指数集体上涨",
+      "url": "https://finance.eastmoney.com/a/202612243963294360.html",
+      "category": "PCB、通信"
+    },
+    {
+      "published_at": "2026-12-24T06:14:41.000Z",
+      "source": "每日经济新闻",
+      "title": "三星电机半导体玻璃基板通过博通评估，业内首家成品封装验证落地",
+      "url": "https://stock.eastmoney.com/a/202612243963287684.html",
+      "category": "半导体设备、PCB"
+    },
+    {
+      "published_at": "2026-12-24T06:14:30.000Z",
+      "source": "界面新闻",
+      "title": "港股AI硬科技回暖，MINIMAX-W领涨，港股通信息技术ETF招商(526050)标的指数涨超1%",
+      "url": "https://stock.eastmoney.com/a/202612243963288667.html",
+      "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-24T06:12:09.000Z",
+      "source": "21世纪经济报道",
+      "title": "MiniMax牵手四家国产EDA厂商，AI叙事延伸至芯片设计工具链，港股通信息技术ETF招商（526050）盘中走强",
+      "url": "https://stock.eastmoney.com/a/202612243963287498.html",
+      "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-24T06:07:30.000Z",
+      "source": "界面新闻",
+      "title": "半导体涨价潮扩散节奏加快，A股硬科技再度发力！沪硅产业涨超4%，科创新材料ETF汇添富(589180)指数逆市涨近2%",
+      "url": "https://stock.eastmoney.com/a/202612243963284671.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-24T06:07:21.000Z",
+      "source": "界面新闻",
+      "title": "科创200ETF鹏华(588240)标的指数涨超2.2%，机器人、芯片携手走强，科技板块内部轮动加速",
+      "url": "https://stock.eastmoney.com/a/202612243963284328.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-24T05:58:00.000Z",
+      "source": "上海证券报·中国证券网",
+      "title": "硬科技产业化提速 科技金融加快向全周期延伸",
+      "url": "https://finance.eastmoney.com/a/202612243963275718.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-24T05:57:52.000Z",
+      "source": "人民财讯",
+      "title": "存储芯片概念活跃 云汉芯城涨超9%",
+      "url": "https://finance.eastmoney.com/a/202612243963280246.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-24T05:54:51.000Z",
+      "source": "经济日报",
+      "title": "央企资产总额首超百万亿元",
+      "url": "https://finance.eastmoney.com/a/202612243963267893.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-24T05:53:15.000Z",
+      "source": "界面新闻",
+      "title": "港股通信息技术ETF鹏华(159185)标的指数涨超1.5%，腾讯混元发布并开源全新flash 模型 Hy4.1 flash",
+      "url": "https://stock.eastmoney.com/a/202612243963267333.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-24T05:42:21.000Z",
+      "source": "每日经济新闻",
+      "title": "20cm速递|科创板中小盘风格走强，科创200ETF国泰（589220）标的指数涨超1.6%",
+      "url": "https://stock.eastmoney.com/a/202612243963255386.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-24T05:38:20.000Z",
+      "source": "每日经济新闻",
+      "title": "工业母机板块震荡走强，工业母机ETF国泰（159667）标的指数涨3.03%",
+      "url": "https://stock.eastmoney.com/a/202612243963254188.html",
+      "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-24T05:32:18.000Z",
+      "source": "科创板日报",
+      "title": "安徽半导体材料“小巨人”安德科铭辅导备案：更换保荐人后二度冲刺IPO 长鑫科技入股",
+      "url": "https://finance.eastmoney.com/a/202612243963252431.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-24T05:28:28.000Z",
+      "source": "中国基金报",
+      "title": "超150亿元，“抄底”！",
+      "url": "https://stock.eastmoney.com/a/202612243963249354.html",
+      "category": "半导体设备"
+    },
+    {
+      "published_at": "2026-12-24T05:25:01.000Z",
+      "source": "东方财富证券",
+      "title": "机器人、半导体、PCB迎来密集催化，科创200ETF鹏华涨超2%",
+      "url": "https://finance.eastmoney.com/a/202612243963247997.html",
+      "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-24T04:37:00.000Z",
+      "source": "财联社",
+      "title": "港股收盘 | 恒生指数单周涨超3% 物理AI概念股表现居前",
+      "url": "https://finance.eastmoney.com/a/202612243963229252.html",
+      "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-24T04:07:04.000Z",
+      "source": "界面新闻",
+      "title": "中际旭创辟谣砍单传闻，两家客户上修NPO需求，创业板算力ETF广发(158049)近10日“吸金”超7000万元，或可关注本轮调整后的中长期配置机会",
+      "url": "https://stock.eastmoney.com/a/202612243963256923.html",
+      "category": "PCB"
+    },
+    {
+      "published_at": "2026-12-24T03:51:07.000Z",
+      "source": "深圳商报·读创",
+      "title": "兴森科技定增“瘦身”：募资总额调减至37亿元，补流还贷项目砍近两成",
+      "url": "https://finance.eastmoney.com/a/202612243963222574.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-24T03:49:54.000Z",
+      "source": "21世纪经济报道",
+      "title": "SK海力士将向AI及半导体基金出资100亿美元，中证半导体材料设备主题指数盘中一度涨近2%，天弘半导体设备基金一键打包产业上游供给端",
+      "url": "https://stock.eastmoney.com/a/202612243963221226.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-24T03:27:49.000Z",
+      "source": "21世纪经济报道",
+      "title": "中际旭创预计明年出货量保持较快增长，中证全指通信设备指数一度涨超1.4%，天弘通信设备基金一键打包全产业链核心环节",
+      "url": "https://stock.eastmoney.com/a/202612243963214274.html",
+      "category": "CPO"
+    },
+    {
+      "published_at": "2026-12-24T03:04:02.000Z",
+      "source": "中华网",
+      "title": "2027年宏观经济调控如何发力 积极政策助力增长 - 中华网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ld2pfRGxkWVhieGIzUmdfMFVxVElKZ2NCeXlyRGZHVVBSN245STVkeVZILVV1YUlNdjVqNHRIcDZzZ05fWHdNR1ZES0U1WGYxeU1CWHhQSzIzTFJkaWVPUjBoMC15Y2h0Y2k1XzItbjg?oc=5",
+      "category": "宏观政策"
+    },
+    {
+      "published_at": "2026-12-24T02:21:25.000Z",
+      "source": "时代财经",
+      "title": "光模块龙头中际旭创紧急发声，2027年订单未遭砍单！股价连跌4天后翻红",
+      "url": "https://finance.eastmoney.com/a/202612243963187628.html",
+      "category": "CPO"
+    },
+    {
+      "published_at": "2026-12-23T23:00:00.000Z",
+      "source": "21世纪经济报道",
+      "title": "聚力“强链补链”，A股半导体寻找确定性",
+      "url": "https://finance.eastmoney.com/a/202612243962712837.html",
+      "category": "CPO"
+    },
+    {
       "published_at": "2026-12-23T19:38:46.000Z",
       "source": "东西问",
       "title": "早知天下事|特朗普：出口管制法案或损害美国芯片产业；俄罗斯已启动激光武器量产；英国首相愿学习中国五年规划；黄仁勋制定应急接班方案",
@@ -75,6 +383,13 @@
       "title": "美股三大指数集体上涨 Anthropic涨超10% 稀土板块上扬、国际油价回落",
       "url": "https://finance.eastmoney.com/a/202612233962618755.html",
       "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-23T18:03:00.000Z",
+      "source": "国际金融报",
+      "title": "A股缩量普跌科技回调 机构研判跨年机会",
+      "url": "https://finance.eastmoney.com/a/202612233962604528.html",
+      "category": "CPO、半导体设备"
     },
     {
       "published_at": "2026-12-23T18:02:55.000Z",
@@ -418,13 +733,6 @@
       "title": "【财闻联播】北方稀土：控股股东 拟大手笔增持！英集芯：拟6.48亿元取得亿芯源半导体控股权",
       "url": "https://forex.eastmoney.com/a/202612233962611637.html",
       "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-23T14:03:00.000Z",
-      "source": "国际金融报",
-      "title": "A股缩量普跌，科技回调，机构研判跨年机会",
-      "url": "https://finance.eastmoney.com/a/202612233962604528.html",
-      "category": "半导体设备、CPO"
     },
     {
       "published_at": "2026-12-23T13:41:56.000Z",
@@ -1365,6 +1673,13 @@
       "category": "PCB"
     },
     {
+      "published_at": "2026-12-23T01:32:00.000Z",
+      "source": "证券之星",
+      "title": "宏观日报_宏观研究_研报 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82c3Q0bVNQejhHYVJUX3V5a3E3WlBEcWxVNXlDM3hObzB4bnRNWGFaYXI1LUFvMDZXbFJQY1BoUW5RdVNDNXcyZmpoSDNJRDBoWl81U0Z1WVEzeTN6c3FoVG5B?oc=5",
+      "category": "宏观政策"
+    },
+    {
       "published_at": "2026-12-22T20:01:44.000Z",
       "source": "上海证券报",
       "title": "中国科创债规模突破3万亿元 对新质生产力领域的覆盖正在拓宽",
@@ -1734,6 +2049,13 @@
       "title": "科技股集体杀跌，跨年行情还有机会吗？",
       "url": "https://stock.eastmoney.com/a/202612223961585358.html",
       "category": "半导体设备、PCB"
+    },
+    {
+      "published_at": "2026-12-22T14:38:00.000Z",
+      "source": "搜狐网",
+      "title": "西部证券，最新研判！ - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3IwUU9LLXJiYkZtQUpDdEU0NmphRE10a1p1TmdqYS1vUU91R2hfMWJNZS1lUks1U1lvSDlBTTZMNnI3YkdrS25obkNPeFVCMWtCQ0o1RGNqOVdFS0pTWWdOUldJSTRFYXk3NDZQUXg1UUZ6U2g4U01INHBYN2Ytb203MDlObEpm?oc=5",
+      "category": "宏观政策"
     },
     {
       "published_at": "2026-12-22T14:38:00.000Z",
@@ -2713,6 +3035,13 @@
       "source": "搜狐网",
       "title": "中国青年报理论版刊发人大重阳研究员蔡彤娟文章 - 搜狐网",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzE1S2xJd2kydkFfVDhBcVVGdXp3OXYtSmtOdHpXOEdZSVBadW1aWkxfQWo0bEo5UFQtTGlGRFRRa08yNFNjbmIwT3I2bWszc2pNV21KTldDTFREbm9pS2ZXUnlsck9CMUdmTGN6WG1zdDF1bmNERGxUcEg3VndjVUFfNFk2Qmp3?oc=5",
+      "category": "宏观政策"
+    },
+    {
+      "published_at": "2026-12-22T01:49:00.000Z",
+      "source": "证券之星",
+      "title": "国内观察：2026年12月中央经济工作会议精神学习：新情况下的积极务实_宏观研究_研报 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQalJfN2VYdjlRYzJUZ3FmWlBFOFFNcDA0N2xoa1lIS0VuTFpyTWxrYUgzNFJyeTZvcDVYVVU3c2loOTRnb3BWQ2pzVmdUSU1kQjlPbE95ZGxDZGttVXd4VHpn?oc=5",
       "category": "宏观政策"
     },
     {
@@ -8307,538 +8636,6 @@
       "title": "A股收评：连续站在“光”里，超2600只个股飘绿，沪指收跌，创业板指收涨；贵金属、通信设备走高；网络安全概念大涨；制药、光伏、GPU下跌",
       "url": "https://stock.eastmoney.com/a/202612173957901271.html",
       "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T06:56:24.000Z",
-      "source": "东方财富(国际)",
-      "title": "机会速递 | OpenAI推出Skydive、Optimus拓宽应用场景，机器人概念迎催化；美对华芯片出口或松绑，AI硬件需求预期改善；国产模型密集更新打破悲观叙事，MINIMAX-W、智谱延续强势",
-      "url": "https://hk.eastmoney.com/a/202612173957885078.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T06:48:44.000Z",
-      "source": "新京报",
-      "title": "梁汝波回应“视频生成占用算力”：我们用被淘汰的芯片生产视频",
-      "url": "https://finance.eastmoney.com/a/202612173957880439.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-17T06:47:15.000Z",
-      "source": "澎湃新闻",
-      "title": "首席连线｜熊园：2027年A股结构性行情延续，看多黄金",
-      "url": "https://forex.eastmoney.com/a/202612173957879381.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-17T06:42:18.000Z",
-      "source": "证券时报",
-      "title": "利好！十三部门印发，事关核技术应用",
-      "url": "https://finance.eastmoney.com/a/202612173957872714.html",
-      "category": "海外科技、算力"
-    },
-    {
-      "published_at": "2026-12-17T06:41:35.000Z",
-      "source": "每日经济新闻",
-      "title": "机构关注医药内需复苏与创新药高质量发展，科创医药ETF华夏（588130）盘中交投活跃",
-      "url": "https://stock.eastmoney.com/a/202612173957872242.html",
-      "category": "A股、海外科技"
-    },
-    {
-      "published_at": "2026-12-17T06:40:26.000Z",
-      "source": "界面新闻",
-      "title": "国核（湛江）第二核能有限公司成立，注册资本6亿",
-      "url": "https://finance.eastmoney.com/a/202612173957869989.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-17T06:40:11.000Z",
-      "source": "上海证券报·中国证券网",
-      "title": "“瞄准”2027年市场机遇 公募发力跨年定增投资",
-      "url": "https://stock.eastmoney.com/a/202612173957873425.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-17T06:39:31.000Z",
-      "source": "第一财经",
-      "title": "核电板块再度拉升",
-      "url": "https://stock.eastmoney.com/a/202612173957873785.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-17T06:39:12.000Z",
-      "source": "财闻",
-      "title": "市场传出陶瓷基板相关订单传闻 科翔股份回应：一切以公告为准",
-      "url": "https://finance.eastmoney.com/a/202612173957868227.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T06:38:36.000Z",
-      "source": "人民财讯",
-      "title": "乐摩科技在昆明新设子公司，含多项物联网业务",
-      "url": "https://finance.eastmoney.com/a/202612173957868315.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-17T06:38:35.000Z",
-      "source": "上海证券报",
-      "title": "两车英伟达芯片被盗，价值逾2亿美元！两名嫌疑人被捕，芯片已追回",
-      "url": "https://finance.eastmoney.com/a/202612173957870039.html",
-      "category": "海外科技、算力"
-    },
-    {
-      "published_at": "2026-12-17T06:38:10.000Z",
-      "source": "每日经济新闻",
-      "title": "上证科创板100指数上涨0.47%，机构看好自主可控加速推进",
-      "url": "https://stock.eastmoney.com/a/202612173957872442.html",
-      "category": "A股、海外科技、半导体设备"
-    },
-    {
-      "published_at": "2026-12-17T06:36:52.000Z",
-      "source": "每日经济新闻",
-      "title": "经济结构向新向优的趋势不改！中证1000ETF华夏（159845）单日净流入10.06亿元",
-      "url": "https://stock.eastmoney.com/a/202612173957872151.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-12-17T06:36:02.000Z",
-      "source": "东方财富Choice数据",
-      "title": "算力租赁板块局部走低 浙大网新触及跌停",
-      "url": "https://finance.eastmoney.com/a/202612173957867363.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-17T06:36:00.000Z",
-      "source": "南方都市报",
-      "title": "新一代GPU登场，海光信息能否补齐国产系统化算力短板",
-      "url": "https://finance.eastmoney.com/a/202612173957876415.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-17T06:35:57.000Z",
-      "source": "中国财富网",
-      "title": "深圳联交所服务中国电子云完成9.9亿元B轮融资",
-      "url": "https://finance.eastmoney.com/a/202612173957867857.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-17T06:34:00.000Z",
-      "source": "券商中国",
-      "title": "8天6板！二六三，再度涨停",
-      "url": "https://finance.eastmoney.com/a/202612173957870428.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-12-17T06:33:00.000Z",
-      "source": "证券时报网",
-      "title": "存储涨价周期催热翻新品 大型手机厂商仍保持谨慎态度",
-      "url": "https://finance.eastmoney.com/a/202612173957871247.html",
-      "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-12-17T06:32:22.000Z",
-      "source": "深圳商报·读创",
-      "title": "连续5周超40只！公募基金年末集中发行科技主题基金",
-      "url": "https://bond.eastmoney.com/a/202612173957871457.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-17T06:32:00.000Z",
-      "source": "南方都市报",
-      "title": "央行政策如何感知公众诉求？新闻发言人以信用修复政策举例",
-      "url": "https://forex.eastmoney.com/a/202612173957871864.html",
-      "category": "通信、算力"
-    },
-    {
-      "published_at": "2026-12-17T06:30:01.000Z",
-      "source": "界面新闻",
-      "title": "蓝箭航天旗下蓝塔光传增资至2.42亿元，新增18家股东",
-      "url": "https://finance.eastmoney.com/a/202612173957865120.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-12-17T06:28:50.000Z",
-      "source": "每日经济新闻",
-      "title": "字节豆包工作日活破1200万，科创人工智能ETF华夏（589010）强势上涨",
-      "url": "https://stock.eastmoney.com/a/202612173957873325.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-12-17T06:28:50.000Z",
-      "source": "每日经济新闻",
-      "title": "机构看好国产算力加速崛起！芯片ETF华夏（159995）近10日吸金7.44亿元",
-      "url": "https://stock.eastmoney.com/a/202612173957873268.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-12-17T06:25:03.000Z",
-      "source": "界面新闻",
-      "title": "每秒百亿次！我国取得超导单光子探测新突破",
-      "url": "https://finance.eastmoney.com/a/202612173957863643.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-12-17T06:24:53.000Z",
-      "source": "每日经济新闻",
-      "title": "消费电子板块强势上涨，消费电子ETF华夏（159732）成交额1.93亿元居同类第一",
-      "url": "https://stock.eastmoney.com/a/202612173957873582.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-12-17T06:24:45.000Z",
-      "source": "每日经济新闻",
-      "title": "算力概念股走强，创业板算力指数涨约2%，相关ETF集体走高",
-      "url": "https://finance.eastmoney.com/a/202612173957865739.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T06:22:39.000Z",
-      "source": "财联社",
-      "title": "主力资金监控：5G概念板块净流入超69亿",
-      "url": "https://stock.eastmoney.com/a/202612173957862964.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-12-17T06:22:06.000Z",
-      "source": "21世纪经济报道",
-      "title": "新手机装上“旧内存” 明年出货或超5000万部",
-      "url": "https://finance.eastmoney.com/a/202612173957859198.html",
-      "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-12-17T06:20:00.000Z",
-      "source": "证券时报网",
-      "title": "今日909只个股突破五日均线",
-      "url": "https://finance.eastmoney.com/a/202612173957862212.html",
-      "category": "A股、通信"
-    },
-    {
-      "published_at": "2026-12-17T06:20:00.000Z",
-      "source": "证券时报网",
-      "title": "【盘中播报】23只A股跌停 公用事业行业跌幅最大",
-      "url": "https://finance.eastmoney.com/a/202612173957864823.html",
-      "category": "A股、通信"
-    },
-    {
-      "published_at": "2026-12-17T06:20:00.000Z",
-      "source": "南方都市报",
-      "title": "长鑫科技入股中兴通讯！斥资26亿港元，拟全投算力研发",
-      "url": "https://finance.eastmoney.com/a/202612173957865060.html",
-      "category": "存储芯片、通信"
-    },
-    {
-      "published_at": "2026-12-17T06:12:57.000Z",
-      "source": "21世纪经济报道",
-      "title": "韧性托底，跃迁向前：八位首席经济学家展望2027中国经济",
-      "url": "https://finance.eastmoney.com/a/202612173957860856.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T06:11:50.000Z",
-      "source": "财联社",
-      "title": "14点快评：短线情绪修复 市场量能有所萎缩",
-      "url": "https://finance.eastmoney.com/a/202612173957864475.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T06:04:56.000Z",
-      "source": "21世纪经济报道",
-      "title": "中际旭创订单能见度延伸至2028年，创业板算力ETF华夏（158041）把握国产算力产业机遇",
-      "url": "https://stock.eastmoney.com/a/202612173957856347.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T06:00:04.000Z",
-      "source": "每日经济新闻",
-      "title": "通信ETF国泰（515880）标的指数迎4连阳！资金连续3日净流入近17亿元",
-      "url": "https://stock.eastmoney.com/a/202612173957875814.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T05:52:35.000Z",
-      "source": "界面新闻",
-      "title": "把脉2027年A股：定价逻辑转向盈利兑现，结构性行情下均衡配置成共识",
-      "url": "https://finance.eastmoney.com/a/202612173957850420.html",
-      "category": "半导体设备"
-    },
-    {
-      "published_at": "2026-12-17T05:46:52.000Z",
-      "source": "界面新闻",
-      "title": "美光科技与三星电子齐扩产，花旗称AI需求未见放缓！科创半导体设备ETF华泰柏瑞(588710)受资金青睐",
-      "url": "https://stock.eastmoney.com/a/202612173957849489.html",
-      "category": "半导体设备、存储芯片"
-    },
-    {
-      "published_at": "2026-12-17T05:45:10.000Z",
-      "source": "深圳商报·读创",
-      "title": "26.44亿港元加码算力！中兴通讯拟向长鑫香港发行1.48亿股H股",
-      "url": "https://finance.eastmoney.com/a/202612173957844833.html",
-      "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-12-17T05:41:00.000Z",
-      "source": "证券时报网",
-      "title": "晨壹基金刘晓丹：并购是一种“缺陷投资”",
-      "url": "https://finance.eastmoney.com/a/202612173957848979.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T05:30:00.000Z",
-      "source": "财中社",
-      "title": "胜宏科技(02476)盘中涨超5%",
-      "url": "https://finance.eastmoney.com/a/202612173957838825.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T05:19:20.000Z",
-      "source": "每日经济新闻",
-      "title": "端侧AI迎密集催化，消费电子ETF富国（561100）盘中涨幅达2.7%",
-      "url": "https://stock.eastmoney.com/a/202612173957843988.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T05:19:19.000Z",
-      "source": "每日经济新闻",
-      "title": "AI产业链继续走强，科创芯片设计ETF富国（589400）盘中涨幅达2.52%",
-      "url": "https://stock.eastmoney.com/a/202612173957844088.html",
-      "category": "半导体设备、PCB"
-    },
-    {
-      "published_at": "2026-12-17T04:55:30.000Z",
-      "source": "证券时报",
-      "title": "存储芯片告别普涨 部分型号价格跌回一年前",
-      "url": "https://finance.eastmoney.com/a/202612173957824863.html",
-      "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-12-17T04:04:18.000Z",
-      "source": "澎湃新闻",
-      "title": "长鑫科技26亿港元入股中兴通讯，国产存储与算力产业链深化合作",
-      "url": "https://finance.eastmoney.com/a/202612173957814392.html",
-      "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-12-17T04:02:09.000Z",
-      "source": "中国经营报",
-      "title": "OPPO成立智能影像产品线 手机厂商跨界争夺手持云台相机市场",
-      "url": "https://finance.eastmoney.com/a/202612173957816562.html",
-      "category": "存储芯片"
-    },
-    {
-      "published_at": "2026-12-17T03:48:00.000Z",
-      "source": "证券日报",
-      "title": "华菱线缆拟投资特种FPC项目及收购鑫诠脑控制权 向系统服务商转型",
-      "url": "https://finance.eastmoney.com/a/202612173957838149.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T03:43:05.000Z",
-      "source": "上观新闻",
-      "title": "智驾或成车企“下半场”胜负手，国产算力亮出底牌",
-      "url": "https://finance.eastmoney.com/a/202612173957817476.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T03:40:00.000Z",
-      "source": "财联社",
-      "title": "抢占航空航天轻量化赛道 华菱线缆全面进军特种FPC",
-      "url": "https://finance.eastmoney.com/a/202612173957803831.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-17T03:38:42.000Z",
-      "source": "21世纪经济报道",
-      "title": "摩根大通大幅上调光模块空间、长鑫战略入股中兴，创业板算力ETF广发（158049）近5日净流入居同标的首位，标的指数盘中最高涨近3%",
-      "url": "https://stock.eastmoney.com/a/202612173957811311.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T03:37:46.000Z",
-      "source": "每日经济新闻",
-      "title": "半导体设备板块回调，半导体设备ETF国泰（159516）近30日吸金超31亿元",
-      "url": "https://stock.eastmoney.com/a/202612173957811171.html",
-      "category": "半导体设备"
-    },
-    {
-      "published_at": "2026-12-17T03:33:13.000Z",
-      "source": "新华财经",
-      "title": "专访复瑞渤：中国期货市场国际化迎来“双向突破”",
-      "url": "https://finance.eastmoney.com/a/202612173957810386.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-17T03:32:48.000Z",
-      "source": "财联社",
-      "title": "ETF午盘：能源化工ETF建信领涨4.82% 半导体设备ETF万家领跌1.93%",
-      "url": "https://stock.eastmoney.com/a/202612173957807462.html",
-      "category": "半导体设备"
-    },
-    {
-      "published_at": "2026-12-17T03:28:42.000Z",
-      "source": "21世纪经济报道",
-      "title": "光模块情绪持续回暖，资金加速流入通信ETF华夏（515050）、创业板人工智能ETF华夏（159381）",
-      "url": "https://stock.eastmoney.com/a/202612173957810186.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T03:26:42.000Z",
-      "source": "21世纪经济报道",
-      "title": "创业板ETF汇添富（159247）标的指数强势拉升！政策暖风频吹，春季行情能否启动？",
-      "url": "https://stock.eastmoney.com/a/202612173957810558.html",
-      "category": "宏观政策、半导体设备"
-    },
-    {
-      "published_at": "2026-12-17T03:25:53.000Z",
-      "source": "界面新闻",
-      "title": "国产替代新催化！半导体设备ETF招商(515080)十日8度净流入，资金在博弈什么？",
-      "url": "https://stock.eastmoney.com/a/202612173957877262.html",
-      "category": "半导体设备"
-    },
-    {
-      "published_at": "2026-12-17T03:24:42.000Z",
-      "source": "21世纪经济报道",
-      "title": "消费ETF汇添富（159928）布局刚需与内需板块，扩大内需再加码，消费板块迎政策暖风！",
-      "url": "https://stock.eastmoney.com/a/202612173957811574.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-17T03:08:41.000Z",
-      "source": "21世纪经济报道",
-      "title": "通信设备概念强势拉升，行业供需格局持续优化 | 异动情报",
-      "url": "https://finance.eastmoney.com/a/202612173957796674.html",
-      "category": "CPO"
-    },
-    {
-      "published_at": "2026-12-17T02:58:41.000Z",
-      "source": "21世纪经济报道",
-      "title": "科创50ETF汇添富（588870）综合覆盖新质生产力板块！海外AI基建限制持续升级，科技自主可控加速推进",
-      "url": "https://stock.eastmoney.com/a/202612173957800051.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-17T01:08:03.000Z",
-      "source": "大越期货",
-      "title": "能化 | 原油：库存去化与地缘扰动支撑短线 年度过剩预期压制 中期偏中性",
-      "url": "https://futures.eastmoney.com/a/202612173957502341.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-17T00:38:00.000Z",
-      "source": "财闻",
-      "title": "财闻早知道丨特朗普称愿意向中国出口更多芯片 OpenAI最快明年2月提交IPO申请",
-      "url": "https://forex.eastmoney.com/a/202612173957495468.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-16T23:59:39.000Z",
-      "source": "中证网",
-      "title": "授信评审席上多了几位内行：“六张网”成明年信贷重点 通信、算力专家坐镇评审",
-      "url": "https://bank.eastmoney.com/a/202612173957692160.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-16T23:58:54.000Z",
-      "source": "人民日报客户端",
-      "title": "证监会部署稳市场 建机制摆在首位",
-      "url": "https://finance.eastmoney.com/a/202612173957340240.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-16T22:00:46.000Z",
-      "source": "东方财富Choice数据",
-      "title": "东方财富财经早餐 12月17日周四",
-      "url": "https://finance.eastmoney.com/a/202612163957180964.html",
-      "category": "海外科技、算力"
-    },
-    {
-      "published_at": "2026-12-16T21:47:22.000Z",
-      "source": "东方财富(国际)",
-      "title": "美股成交额前20：美股半导体全线大涨 AMD涨超9%",
-      "url": "https://stock.eastmoney.com/a/202612173957273744.html",
-      "category": "海外科技、存储芯片、通信"
-    },
-    {
-      "published_at": "2026-12-16T21:42:56.000Z",
-      "source": "东方财富(国际)",
-      "title": "美股ETF追踪 | 芯片股集体大涨 三倍做多半导体ETF涨超19%",
-      "url": "https://stock.eastmoney.com/a/202612173957272892.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-16T21:26:57.000Z",
-      "source": "东方财富研究中心",
-      "title": "12月17日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-      "url": "https://finance.eastmoney.com/a/202612173957240189.html",
-      "category": "A股、半导体设备、算力"
-    },
-    {
-      "published_at": "2026-12-16T21:16:06.000Z",
-      "source": "第一财经",
-      "title": "美股收涨，道指涨0.42%，标普500指数涨1.16%，纳指涨1.37%",
-      "url": "https://stock.eastmoney.com/a/202612173957270893.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-16T21:11:58.000Z",
-      "source": "央视新闻",
-      "title": "欧乌推进联合研发“弗雷娅”反导系统 谋求防务自主",
-      "url": "https://finance.eastmoney.com/a/202612173957269949.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-16T21:00:51.000Z",
-      "source": "东方财富Choice数据",
-      "title": "美股三大指数集体收涨 费城半导体指数大涨约6%",
-      "url": "https://finance.eastmoney.com/a/202612173957268424.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-16T21:00:07.000Z",
-      "source": "东方财富Choice数据",
-      "title": "美股三大指数集体收涨 费城半导体指数涨近6% 芯片、存储、云计算服务商板块大涨",
-      "url": "https://finance.eastmoney.com/a/202612163957182491.html",
-      "category": "海外科技、存储芯片"
-    },
-    {
-      "published_at": "2026-12-16T20:48:45.000Z",
-      "source": "上海证券报",
-      "title": "产业趋势向好叠加资金助推 机构看好国产自主可控板块",
-      "url": "https://finance.eastmoney.com/a/202612173957253510.html",
-      "category": "海外科技、半导体设备、算力"
-    },
-    {
-      "published_at": "2026-12-16T20:36:57.000Z",
-      "source": "上海证券报",
-      "title": "上市券商中期分红迎来集中落地期 板块或步入政策底市场底交汇阶段",
-      "url": "https://finance.eastmoney.com/a/202612173957253775.html",
-      "category": "A股"
-    },
-    {
-      "published_at": "2026-12-16T20:17:26.000Z",
-      "source": "经济参考报",
-      "title": "为生育养育减负 多地打出政策“组合拳”",
-      "url": "https://finance.eastmoney.com/a/202612173957265552.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-16T20:17:13.000Z",
-      "source": "经济参考报",
-      "title": "从“能跑”到“好用” 无人驾驶加速驶向现实生活",
-      "url": "https://finance.eastmoney.com/a/202612173957265182.html",
-      "category": "通信"
-    },
-    {
-      "published_at": "2026-12-16T20:17:09.000Z",
-      "source": "经济参考报",
-      "title": "智驾收费：关键不是“收不收”而是“值不值”",
-      "url": "https://finance.eastmoney.com/a/202612173957264482.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-16T20:16:58.000Z",
-      "source": "经济参考报",
-      "title": "志芯科技：为高功率芯片“退烧”",
-      "url": "https://finance.eastmoney.com/a/202612173957264698.html",
-      "category": "算力"
     }
   ]
 }
