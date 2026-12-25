@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:53:25.546Z",
+  "updated_at": "2026-12-25T19:34:47.678Z",
   "status": "正常",
   "retained": false,
   "statuses": [
@@ -42,6 +42,230 @@
   ],
   "articles": [
     {
+      "published_at": "2026-12-25T19:13:27.000Z",
+      "source": "中国经营网",
+      "title": "东阳光子公司拟签液冷大单 关联交易成最大挑战",
+      "url": "https://finance.eastmoney.com/a/202612263964703812.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-25T19:10:26.000Z",
+      "source": "中国经营网",
+      "title": "下调固定对价+延长考核期 剑桥科技收购苏州鼎芯或存风险",
+      "url": "https://finance.eastmoney.com/a/202612263964703785.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-25T19:04:14.000Z",
+      "source": "中国经营网",
+      "title": "AI办公这一年：真实渗透率是考验",
+      "url": "https://finance.eastmoney.com/a/202612263964703531.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-25T19:01:00.000Z",
+      "source": "中国经营网",
+      "title": "18家机构入股蓝箭航天子公司 资金沿产业链流动",
+      "url": "https://finance.eastmoney.com/a/202612263964703435.html",
+      "category": "海外科技、通信"
+    },
+    {
+      "published_at": "2026-12-25T18:58:06.000Z",
+      "source": "中国经营网",
+      "title": "航天环宇15.5亿定增闯关 押注大飞机复材第二曲线",
+      "url": "https://finance.eastmoney.com/a/202612263964703644.html",
+      "category": "海外科技、通信"
+    },
+    {
+      "published_at": "2026-12-25T18:55:27.000Z",
+      "source": "中国经营网",
+      "title": "人形机器人相关业务占比不足0.6% 华新精科股价何以“高飞”？",
+      "url": "https://finance.eastmoney.com/a/202612263964703254.html",
+      "category": "A股、海外科技"
+    },
+    {
+      "published_at": "2026-12-25T18:52:17.000Z",
+      "source": "中国经营网",
+      "title": "从“能演示”到“能上岗” 北京人形生态大会里的“经营验证”考题",
+      "url": "https://finance.eastmoney.com/a/202612263964703357.html",
+      "category": "海外科技、算力"
+    },
+    {
+      "published_at": "2026-12-25T18:51:02.000Z",
+      "source": "上海证券报",
+      "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
+      "url": "https://forex.eastmoney.com/a/202612263964702988.html",
+      "category": "宏观政策、海外科技"
+    },
+    {
+      "published_at": "2026-12-25T18:51:02.000Z",
+      "source": "上海证券报",
+      "title": "券商出海2026：资本为帆，专业为舵",
+      "url": "https://finance.eastmoney.com/a/202612263964700922.html",
+      "category": "海外科技"
+    },
+    {
+      "published_at": "2026-12-25T18:50:44.000Z",
+      "source": "上海证券报",
+      "title": "A股高股息红利股持续活跃 机构：春季行情有望成为全年重要布局窗口",
+      "url": "https://finance.eastmoney.com/a/202612263964701536.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-25T18:50:30.000Z",
+      "source": "上海证券报",
+      "title": "创投2026：长线资金入场 未来产业吸金",
+      "url": "https://finance.eastmoney.com/a/202612263964701240.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-25T18:50:18.000Z",
+      "source": "上海证券报",
+      "title": "唯特偶收到警示函 大股东及高管或“掐点”套现",
+      "url": "https://finance.eastmoney.com/a/202612263964700819.html",
+      "category": "PCB、算力"
+    },
+    {
+      "published_at": "2026-12-25T18:49:10.000Z",
+      "source": "中国经营网",
+      "title": "募资额两度下调 中创智领40.52亿元转债落地",
+      "url": "https://bond.eastmoney.com/a/202612263964702078.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-25T18:36:58.000Z",
+      "source": "中国经营网",
+      "title": "消金智能体进入核心流程 效率之外再算价值账",
+      "url": "https://bank.eastmoney.com/a/202612263964701747.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-25T18:25:03.000Z",
+      "source": "中国经营网",
+      "title": "碳足迹贷款常态化探索：专项创新转向制度化产品",
+      "url": "https://bank.eastmoney.com/a/202612263964700321.html",
+      "category": "算力"
+    },
+    {
+      "published_at": "2026-12-25T18:07:06.000Z",
+      "source": "中国经营网",
+      "title": "八部门联合发文 为民企参与国家重大项目“划重点”",
+      "url": "https://finance.eastmoney.com/a/202612263964699521.html",
+      "category": "通信、算力"
+    },
+    {
+      "published_at": "2026-12-25T18:04:04.000Z",
+      "source": "中国经营网",
+      "title": "“老产业”焕新“新产业”崛起 转型升级大势所趋",
+      "url": "https://finance.eastmoney.com/a/202612263964699635.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-25T17:13:40.000Z",
+      "source": "证券时报",
+      "title": "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”",
+      "url": "https://finance.eastmoney.com/a/202612263964695040.html",
+      "category": "A股、PCB、通信"
+    },
+    {
+      "published_at": "2026-12-25T17:08:13.000Z",
+      "source": "证券时报",
+      "title": "中国人民银行货币政策委员会召开2026年第四季度例会 完善资本市场稳市机制 提供充足流动性保障",
+      "url": "https://forex.eastmoney.com/a/202612263964695491.html",
+      "category": "宏观政策"
+    },
+    {
+      "published_at": "2026-12-25T17:07:58.000Z",
+      "source": "证券时报",
+      "title": "工程建设标准“十五五”规划发布 加快“好房子”等新型标准体系建设",
+      "url": "https://finance.eastmoney.com/a/202612263964696154.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-25T17:07:52.000Z",
+      "source": "证券时报",
+      "title": "中国证监会主席吴清带队赴中国人民银行、国务院国资委、金融监管总局交流 进一步完善稳市机制 持续深化投融资综合改革",
+      "url": "https://finance.eastmoney.com/a/202612263964695998.html",
+      "category": "宏观政策"
+    },
+    {
+      "published_at": "2026-12-25T17:07:47.000Z",
+      "source": "证券时报",
+      "title": "2026年A股结构性特征凸显 红利赛道跑赢市场",
+      "url": "https://finance.eastmoney.com/a/202612263964694713.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-25T17:07:32.000Z",
+      "source": "证券时报",
+      "title": "年末A股缩量震荡 汽车产业链跑出加速度",
+      "url": "https://finance.eastmoney.com/a/202612263964695171.html",
+      "category": "A股、通信"
+    },
+    {
+      "published_at": "2026-12-25T17:07:30.000Z",
+      "source": "证券时报",
+      "title": "港股IPO迎A+H大年 储备梯队持续扩容",
+      "url": "https://finance.eastmoney.com/a/202612263964695281.html",
+      "category": "A股"
+    },
+    {
+      "published_at": "2026-12-25T17:07:11.000Z",
+      "source": "证券时报",
+      "title": "一日公告两笔投资合计157亿元 西安奕材加码硅材料产能",
+      "url": "https://finance.eastmoney.com/a/202612263964694896.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-25T16:56:00.000Z",
+      "source": "证券日报",
+      "title": "数字基础设施赋能沿边地区发展",
+      "url": "https://finance.eastmoney.com/a/202612263964696462.html",
+      "category": "通信"
+    },
+    {
+      "published_at": "2026-12-25T16:55:00.000Z",
+      "source": "证券日报",
+      "title": "中国人民银行货币政策委员会2026年第四季度例会：维护金融市场稳定运行 提供充足流动性保障",
+      "url": "https://forex.eastmoney.com/a/202612263964698622.html",
+      "category": "宏观政策"
+    },
+    {
+      "published_at": "2026-12-25T16:50:26.000Z",
+      "source": "财联社",
+      "title": "存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了",
+      "url": "https://finance.eastmoney.com/a/202612253964684761.html",
+      "category": "存储芯片、海外科技"
+    },
+    {
+      "published_at": "2026-12-25T16:49:00.000Z",
+      "source": "财闻",
+      "title": "AI手机的2026：智能体撞上生态墙",
+      "url": "https://finance.eastmoney.com/a/202612263964694064.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-25T16:00:33.000Z",
+      "source": "21世纪经济报道",
+      "title": "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+      "url": "https://finance.eastmoney.com/a/202612263964691616.html",
+      "category": "半导体设备、PCB"
+    },
+    {
+      "published_at": "2026-12-25T15:55:07.000Z",
+      "source": "上海证券报·中国证券网",
+      "title": "12月25日晚间重要公告集锦",
+      "url": "https://finance.eastmoney.com/a/202612253964687652.html",
+      "category": "存储芯片"
+    },
+    {
+      "published_at": "2026-12-25T15:52:06.000Z",
+      "source": "财联社",
+      "title": "157亿！西安奕材“武汉+合肥”双线扩产能 加码12英寸硅片",
+      "url": "https://finance.eastmoney.com/a/202612253964687178.html",
+      "category": "存储芯片"
+    },
+    {
       "published_at": "2026-12-25T15:44:55.000Z",
       "source": "界面新闻",
       "title": "全球每两副AI眼镜有一副产自东莞",
@@ -61,13 +285,6 @@
       "title": "AI危机袭来！一银行：暂停资金转账",
       "url": "https://bank.eastmoney.com/a/202612253964685246.html",
       "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-25T15:39:26.000Z",
-      "source": "财联社",
-      "title": "存储芯片“小巨人”驰拓科技获超10亿C轮融资 中国移动链长基金、中国船舶集团投了",
-      "url": "https://finance.eastmoney.com/a/202612253964684761.html",
-      "category": "海外科技、存储芯片"
     },
     {
       "published_at": "2026-12-25T15:37:16.000Z",
@@ -8377,153 +8594,6 @@
       "title": "半导体领域并购意在强链补链",
       "url": "https://finance.eastmoney.com/a/202612193959466678.html",
       "category": "半导体设备、通信"
-    },
-    {
-      "published_at": "2026-12-18T19:29:59.000Z",
-      "source": "国际金融报",
-      "title": "港股创新药ETF连续上涨，当前布局机会如何？",
-      "url": "https://hk.eastmoney.com/a/202612183959437719.html",
-      "category": "半导体设备、A股"
-    },
-    {
-      "published_at": "2026-12-18T19:01:07.000Z",
-      "source": "中国经营网",
-      "title": "前三季度营收占比仅1.06% 光洋股份如何打造机器人“第二增长曲线”？",
-      "url": "https://finance.eastmoney.com/a/202612193959473711.html",
-      "category": "PCB"
-    },
-    {
-      "published_at": "2026-12-18T18:58:57.000Z",
-      "source": "上海证券报",
-      "title": "多维度提升预期管理软实力 资本市场转向制度化稳市",
-      "url": "https://stock.eastmoney.com/a/202612193959474646.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-18T18:24:52.000Z",
-      "source": "中国经营网",
-      "title": "蓄力新一年公司治理提质 农商行年末人事调整密集落地",
-      "url": "https://bank.eastmoney.com/a/202612193959470985.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-18T18:24:46.000Z",
-      "source": "东方财富Choice数据",
-      "title": "美股三大指数均涨超1% Anthropic股价续创新高",
-      "url": "https://finance.eastmoney.com/a/202612183959392114.html",
-      "category": "海外科技、存储芯片"
-    },
-    {
-      "published_at": "2026-12-18T18:19:10.000Z",
-      "source": "中国经营网",
-      "title": "县域科创企业成长记：银企相伴从车间走向全球市场",
-      "url": "https://bank.eastmoney.com/a/202612193959470284.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-18T18:16:16.000Z",
-      "source": "中国经营网",
-      "title": "长钱长配：险资布局算力新基建",
-      "url": "https://insurance.eastmoney.com/a/202612193959469868.html",
-      "category": "海外科技、算力"
-    },
-    {
-      "published_at": "2026-12-18T18:10:07.000Z",
-      "source": "中国经营网",
-      "title": "党建扎根一线 园区产业沿链成势",
-      "url": "https://finance.eastmoney.com/a/202612193959470511.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-18T18:06:55.000Z",
-      "source": "中国经营网",
-      "title": "5年运货超9600万吨：中老铁路把“通道”跑成“产业带”",
-      "url": "https://finance.eastmoney.com/a/202612193959469953.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-18T18:06:11.000Z",
-      "source": "证券时报",
-      "title": "证监会召开专家企业家座谈会指出 坚定信心 共同促进资本市场平稳健康发展",
-      "url": "https://stock.eastmoney.com/a/202612193959468362.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-18T18:06:02.000Z",
-      "source": "证券时报",
-      "title": "大湾区交易所科技大会召开 推动构建安全可信AI能力体系",
-      "url": "https://finance.eastmoney.com/a/202612193959468630.html",
-      "category": "海外科技"
-    },
-    {
-      "published_at": "2026-12-18T18:05:59.000Z",
-      "source": "证券时报",
-      "title": "具身智能仍是调研主线 资本动向与前沿验证受关注",
-      "url": "https://finance.eastmoney.com/a/202612193959469433.html",
-      "category": "通信、算力"
-    },
-    {
-      "published_at": "2026-12-18T18:05:45.000Z",
-      "source": "证券时报",
-      "title": "国产算力聚势成链 跨域调度与异构适配打开应用空间",
-      "url": "https://finance.eastmoney.com/a/202612193959469636.html",
-      "category": "通信、算力"
-    },
-    {
-      "published_at": "2026-12-18T18:05:15.000Z",
-      "source": "证券时报",
-      "title": "A股缩量震荡 机器人产业链全线活跃",
-      "url": "https://finance.eastmoney.com/a/202612193959468976.html",
-      "category": "宏观政策、A股、通信、算力"
-    },
-    {
-      "published_at": "2026-12-18T18:04:07.000Z",
-      "source": "中国经营网",
-      "title": "把潜力变为势能 2027年扩大内需怎么干",
-      "url": "https://finance.eastmoney.com/a/202612193959470152.html",
-      "category": "宏观政策"
-    },
-    {
-      "published_at": "2026-12-18T18:04:01.000Z",
-      "source": "财联社",
-      "title": "微软年内第二次提前“后量子时代”安全升级时间表",
-      "url": "https://finance.eastmoney.com/a/202612193959469242.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-18T17:22:00.000Z",
-      "source": "证券日报",
-      "title": "AI推动显示产业分化 落地能力成关键",
-      "url": "https://finance.eastmoney.com/a/202612193959466356.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-18T17:22:00.000Z",
-      "source": "证券日报",
-      "title": "多因素驱动电网设备板块景气度提升",
-      "url": "https://finance.eastmoney.com/a/202612193959466446.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-18T17:22:00.000Z",
-      "source": "证券日报",
-      "title": "天数智芯副总裁邹翾：国产图形处理器竞争走向系统级交付",
-      "url": "https://finance.eastmoney.com/a/202612193959466577.html",
-      "category": "算力"
-    },
-    {
-      "published_at": "2026-12-18T17:10:00.000Z",
-      "source": "证券日报",
-      "title": "富时罗素指数系列2026年四季度调整落地",
-      "url": "https://finance.eastmoney.com/a/202612193959464880.html",
-      "category": "A股、通信"
-    },
-    {
-      "published_at": "2026-12-18T17:10:00.000Z",
-      "source": "证券日报",
-      "title": "今年前11个月证券交易印花税同比增长44.2%",
-      "url": "https://finance.eastmoney.com/a/202612193959465321.html",
-      "category": "A股"
     }
   ]
 }
